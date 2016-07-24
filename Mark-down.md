@@ -5,3 +5,4 @@
 4. Dùng dấu "* " đằng trước nội dung để tạo thành Unordered List.
 5. Dùng dấu "1. " đằng trước nội dung để tạo thành Ordered List.
 6. Dùng cú pháp [Tên link] và (Đường dẫn) để tạo thành 1 link [] và () phải liền nhau.
+7. Dùng "`"."Tên ngôn ngữ" để hiển thị code ra màn hình và sau đó đóng lại bằng "`".
