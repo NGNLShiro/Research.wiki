@@ -31,7 +31,9 @@ Góc trên cùng bên phải của trang Github có 2 icons gồm dấu + và 1 
 * $ git clone //Dùng để down file từ git về máy (thư mục phải trống)
 
 * $ git status //Dùng để kiểm tra công việc, file hiện tại.
+
                // Dòng chữ màu đỏ là file đang được xử lý.
+
                //Dòng chữ màu xanh là file đã được xử lý, đã được lưu vào local, folder đang làm việc và sẵn sàng cho công việc tiếp theo.
 * $ git add .  //Thêm dữ liệu vào file
 
