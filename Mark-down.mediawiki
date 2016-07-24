@@ -1,8 +1,16 @@
-##Mark down
-1. Dùng dấu "#" để đánh dấu title ( "#" = "h1", "##" = "h2", tương tự đến h6)
+Mark down
+
+1. Dùng dấu "#" để đánh dấu title ( "#" = "h1", "##" = "h2", tương tự đến h6).
+   VD : ##Title
 2. Dùng dấu "**" để bọc nội dung muốn in đậm.
+   VD : **Bold**
 3. Dùng dấu "_" để bọc nội dung muốn in nghiêng.
+   VD : _Text_
 4. Dùng dấu "* " đằng trước nội dung để tạo thành Unordered List.
+   VD : * List 1
 5. Dùng dấu "1. " đằng trước nội dung để tạo thành Ordered List.
+   VD : 1. List 1
 6. Dùng cú pháp [Tên link] và (Đường dẫn) để tạo thành 1 link [] và () phải liền nhau.
-7. Dùng "`"."Tên ngôn ngữ" để hiển thị code ra màn hình và sau đó đóng lại bằng "`".
+   VD : [google](google.com)
+7. Dùng dấu "```"."Tên ngôn ngữ" để đánh dấu vùng hiển thị code. Sau đó dùng thẻ "```" để đóng lại.
+   VD : ```PHP  <?php echo 123; ?>   ```
